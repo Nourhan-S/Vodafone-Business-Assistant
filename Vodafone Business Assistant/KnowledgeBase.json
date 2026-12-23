@@ -1,0 +1,228 @@
+
+{
+  "sections": [
+    {
+      "screen": "Streams",
+      "purpose": "Allows a product owner or developer to view their platform configuration, calculations, and live checks. This is the primary operational page for managing platform configuration.",
+      "actions": [
+        {
+          "name": "View",
+          "description": "View existing configuration records and settings."
+        },
+        {
+          "name": "Edit",
+          "description": "Edit existing configuration rows."
+        },
+        {
+          "name": "Delete",
+          "description": "Delete single or multiple rows."
+        },
+        {
+          "name": "Bulk Update",
+          "description": "Perform bulk updates based on selected filters."
+        },
+        {
+          "name": "Search and Filter",
+          "description": "Filter and search configuration data."
+        },
+        {
+          "name": "Chatbot Assistance",
+          "description": "Receive assistance from the page-specific chatbot."
+        },
+        {
+          "name": "Review Calculations and Live Checks",
+          "description": "Review calculations and live check configurations."
+        }
+      ]
+    },
+    {
+      "screen": "Analytics Dashboard",
+      "purpose": "Provides performance insights for each platform and offer.",
+      "actions": [
+        {
+          "name": "View Assignments",
+          "description": "View assignments per offer."
+        },
+        {
+          "name": "View Redemptions",
+          "description": "View redemptions per offer."
+        },
+        {
+          "name": "Monitor Redemption Rate",
+          "description": "Monitor redemption rate."
+        },
+        {
+          "name": "Track Success and Failure",
+          "description": "Track success and failure rates."
+        },
+        {
+          "name": "Analyze Performance",
+          "description": "Analyze platform performance trends."
+        },
+        {
+          "name": "Identify Underperforming Offers",
+          "description": "Identify underperforming offers and campaigns."
+        }
+      ]
+    },
+    {
+      "screen": "Trigger Dispatching",
+      "purpose": "Allows AOM product owners to dynamically manage offer routing and trigger execution.",
+      "actions": [
+        {
+          "name": "Route Offers",
+          "description": "Route offers to target destinations."
+        },
+        {
+          "name": "Configure Channels",
+          "description": "Configure communication channels."
+        },
+        {
+          "name": "Configure Triggers",
+          "description": "Configure triggers dynamically."
+        },
+        {
+          "name": "Control Execution",
+          "description": "Control trigger execution behavior."
+        },
+        {
+          "name": "Manage Dispatching Rules",
+          "description": "Manage dispatching rules."
+        }
+      ]
+    },
+    {
+      "screen": "Create New Stream",
+      "purpose": "Used when onboarding a newly established platform.",
+      "actions": [
+        {
+          "name": "Create Configuration",
+          "description": "Create a new platform configuration."
+        },
+        {
+          "name": "Configure Business Rules",
+          "description": "Configure dynamic business rules."
+        },
+        {
+          "name": "Define Calculations",
+          "description": "Define calculations."
+        },
+        {
+          "name": "Configure Live Checks",
+          "description": "Configure live checks."
+        },
+        {
+          "name": "Prepare for Production",
+          "description": "Prepare a platform for production usage."
+        }
+      ]
+    },
+    {
+      "screen": "Scripts",
+      "purpose": "Allows product owners to manage platform-specific scripting logic.",
+      "navigation": "Administration > Scripts",
+      "fields": [
+        "Script Name",
+        "Description"
+      ],
+      "actions": [
+        {
+          "name": "Modify Scripts",
+          "description": "Modify platform scripts."
+        },
+        {
+          "name": "Configure Mappings",
+          "description": "Configure mappings."
+        },
+        {
+          "name": "Manage Base Variables",
+          "description": "Manage base variables."
+        },
+        {
+          "name": "Review Scripts",
+          "description": "Review existing script implementations."
+        },
+        {
+          "name": "Add",
+          "description": "Add a new script."
+        },
+        {
+          "name": "Submit Changes",
+          "description": "Submit changes to the script configuration."
+        },
+        {
+          "name": "Delete",
+          "description": "Delete a script."
+        }
+      ]
+    },
+    {
+      "screen": "Catalogues",
+      "purpose": "Used to manage business catalog data.",
+      "actions": [
+        {
+          "name": "Configure Product Catalogue",
+          "description": "Configure product catalogue."
+        },
+        {
+          "name": "Configure Offers Catalogue",
+          "description": "Configure offers catalogue."
+        },
+        {
+          "name": "Configure Incentives",
+          "description": "Configure incentive configuration."
+        },
+        {
+          "name": "Add Items",
+          "description": "Add catalogue items."
+        },
+        {
+          "name": "Edit Items",
+          "description": "Edit catalogue items."
+        },
+        {
+          "name": "View Catalogue",
+          "description": "View catalogue data."
+        },
+        {
+          "name": "Delete Entries",
+          "description": "Delete catalogue entries."
+        }
+      ]
+    },
+    {
+      "screen": "Campaigns",
+      "purpose": "Allows creation and management of business campaigns.",
+      "actions": [
+        {
+          "name": "Create SMS Campaign",
+          "description": "Create static SMS communication campaigns."
+        },
+        {
+          "name": "Create Gift Campaign",
+          "description": "Create static gift campaigns such as compensation campaigns."
+        },
+        {
+          "name": "Create Offline Push Campaign",
+          "description": "Create offline push campaigns."
+        },
+        {
+          "name": "Manage Campaigns",
+          "description": "Manage campaign definitions."
+        },
+        {
+          "name": "Review Campaigns",
+          "description": "Review campaign configurations."
+        }
+      ]
+    }
+  ],
+  "typical_business_flow": [
+    "Create or configure a platform using Create New Stream.",
+    "Maintain operational settings through Streams.",
+    "Manage scripts and catalogues to support business requirements.",
+    "Create campaigns.",
+    "Use Trigger Dispatching to route offers and communications.",
+    "Monitor performance through the Analytics Dashboard."
+  ]
+}
